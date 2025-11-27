@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air-Writing Recognition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✍️ Air-Writing Recognition</h1>
+            <p>Write in the air with your index finger!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="video-section">
+                <h2>📹 Live Camera</h2>
+                <img src="/video_feed" alt="Video Feed" class="stream">
+                <div class="controls-info">
+                    <h3>Gestures:</h3>
+                    <ul>
+                        <li>☝️ <strong>Index Finger</strong> - Write</li>
+                        <li>✌️ <strong>Two Fingers</strong> - Space</li>
+                        <li>👍 <strong>Thumb Up</strong> - New Line</li>
+                        <li>✊ <strong>Fist</strong> - Clear Board</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="board-section">
+                <h2>📝 Virtual Board</h2>
+                <img src="/board_feed" alt="Board Feed" class="stream">
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with Python, OpenCV, MediaPipe & TensorFlow</p>
+        </footer>
+    </div>
+</body>
+</html>
